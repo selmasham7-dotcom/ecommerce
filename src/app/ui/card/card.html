@@ -1,0 +1,19 @@
+<div class="card shadow" style="width: 22rem;">
+  <img
+    src="{{productData.image}}"
+    class="card-img-top">
+
+  <div class="card-body">
+    <h5 class="card-title">{{productData.title}}</h5>
+
+    <p class="card-text">
+     {{productData.description}}
+    </p>
+
+    <h4 class="text-success">{{productData.price}}</h4>
+
+    <a [routerLink]="['/info',productData.id]" class="btn btn-primary">
+      View details
+    </a>
+  </div>
+</div>

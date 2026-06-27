@@ -1,0 +1,16 @@
+import { HttpClient } from '@angular/common/http';
+import { Injectable, Service } from '@angular/core';
+
+@Injectable({
+    providedIn: 'root',
+})
+export class ApiService {
+    constructor(private http:HttpClient) { }
+
+getAllProducts(){
+    return this.http.get("https://fakestoreapi.com/products")
+}
+getProductDetails(id: any){
+    return this.http.get(`https://fakestoreapi.com/products/${id}`)
+}
+}

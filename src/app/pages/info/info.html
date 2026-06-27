@@ -1,0 +1,56 @@
+<div class="container mt-5">
+
+    <div class="row">
+
+        <!-- Left Side Product Image -->
+
+        <div class="col-md-6">
+
+            <div class="card shadow border-0">
+
+                <img src="{{singleProduct.image}}"
+                    class="img-fluid p-4" alt="Product Image">
+
+            </div>
+
+        </div>
+
+        <!-- Right Side Product Details -->
+
+        <div class="col-md-6">
+
+            <div class="card shadow border-0 h-100">
+
+                <div class="card-body">
+
+                    <h2 class="fw-bold">
+                        {{singleProduct.title}}
+                    </h2>
+
+                    <h3 class="text-success mt-3">
+                        {{singleProduct.price}}
+                    </h3>
+
+                    <hr>
+
+                    <h5>Product Details</h5>
+
+                    <p>
+                        {{singleProduct.description}}
+                    </p>
+
+                    
+
+                    <button class="btn btn-primary mt-3">
+                       Buy now
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
